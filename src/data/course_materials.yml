@@ -38,6 +38,7 @@ courses:
       Tutorial_9_Graph_Isomorphism_Hypercubes_Longest_Paths.pdf: "Tutorial 9: Graph Isomorphism, Hypercubes, and Longest Paths"
       Tutorial_10_Complements_Duals_Region_Counting_Bipartite.pdf: "Tutorial 10: Complements, Duals, Region Counting, and Bipartite Graphs"
       Tutorial_11_Hamilton_Cycles_Graph_Colouring.pdf: "Tutorial 11: Hamilton Cycles and Graph Colouring"
+      Tutorial_12_Trees_Degree_Counting_Connectivity.pdf: "Tutorial 12: Trees, Degree Counting, and Connectivity"
       COMP339_Lecture_Induction_and_Strong_Induction.pdf: "Lecture Notes: Induction and Strong Induction"
       COMP339_Lecture_Graph_Theory_Basics.pdf: "Lecture Notes: Graph Theory Basics"
     topics:
@@ -51,6 +52,7 @@ courses:
       Tutorial_9_Graph_Isomorphism_Hypercubes_Longest_Paths.pdf: "Graph isomorphism and invariants, complements, hypercubes and Gray codes, path counting, prescribed degrees, longest-path arguments, and bipartite paths."
       Tutorial_10_Complements_Duals_Region_Counting_Bipartite.pdf: "The edge-budget argument for a graph and its complement, dual graphs, bounds from region degrees, degree-sum extremal problems (bound, then attain), bipartite graphs and odd cycles (Kőnig), hereditary properties, and complements of joins."
       Tutorial_11_Hamilton_Cycles_Graph_Colouring.pdf: "Proofs that no Hamilton cycle exists (forced edges, premature cycles, cut sets), the theorems of Ore and Dirac, necessary versus sufficient conditions (converse, inverse, contrapositive), the chromatic number from both sides, greedy colouring, and counting edges inside and between classes."
+      Tutorial_12_Trees_Degree_Counting_Connectivity.pdf: "Handshaking and degree sequences, the two equations of a tree (counting leaves, vertices and edges), proving that a graph contains a cycle, few edges versus many edges for connectivity, and the alternation argument against Hamilton cycles in bipartite graphs."
       COMP339_Lecture_Graph_Theory_Basics.pdf: "Graph theory basics (Sections 11.1 to 11.3): directed and undirected graphs, trails, paths and cycles, connectivity, subgraphs and complements, graph isomorphism, and vertex degree."
       COMP339_Tutorial_7_Graph_Theory.pdf: "The Handshaking Theorem, complete and regular graphs, Eulerian trails and Euler’s theorem, a lower bound on the edges of a connected graph, bipartite and planar graphs (K5 and K3,3), and forcing a triangle."
       COMP339_Tutorial_8_Graph_Theory.pdf: "Euler’s formula and the edge bounds, subdivisions and Kuratowski’s theorem (the Petersen graph), complements, Hamilton paths and cycles, trees and pendant vertices, orientations, and Rédei’s theorem."
@@ -71,6 +73,7 @@ courses:
         Tutorial_9_Graph_Isomorphism_Hypercubes_Longest_Paths.pdf: "Tutoriel 9 : isomorphisme de graphes, hypercubes et plus longs chemins"
         Tutorial_10_Complements_Duals_Region_Counting_Bipartite.pdf: "Tutoriel 10 : compléments, graphes duaux, dénombrement des régions et graphes bipartis"
         Tutorial_11_Hamilton_Cycles_Graph_Colouring.pdf: "Tutoriel 11 : cycles hamiltoniens et coloration de graphes"
+        Tutorial_12_Trees_Degree_Counting_Connectivity.pdf: "Tutoriel 12 : arbres, dénombrement des degrés et connexité"
         COMP339_Lecture_Induction_and_Strong_Induction.pdf: "Notes de cours : récurrence simple et forte"
         COMP339_Lecture_Graph_Theory_Basics.pdf: "Notes de cours : bases de la théorie des graphes"
       topics:
@@ -84,6 +87,7 @@ courses:
         Tutorial_9_Graph_Isomorphism_Hypercubes_Longest_Paths.pdf: "Isomorphisme et invariants, compléments, hypercubes et codes de Gray, dénombrement de chemins, degrés prescrits, plus longs chemins et chemins dans les graphes bipartis."
         Tutorial_10_Complements_Duals_Region_Counting_Bipartite.pdf: "Argument du budget d’arêtes pour un graphe et son complément, graphes duaux, bornes tirées des degrés des régions, problèmes extrémaux sur la somme des degrés (borner, puis atteindre), graphes bipartis et cycles impairs (Kőnig), propriétés héréditaires et compléments de joints."
         Tutorial_11_Hamilton_Cycles_Graph_Colouring.pdf: "Preuves qu’un cycle hamiltonien n’existe pas (arêtes forcées, cycles prématurés, ensembles séparateurs), théorèmes d’Ore et de Dirac, condition nécessaire ou suffisante (réciproque, inverse, contraposée), nombre chromatique par borne inférieure et supérieure, coloration gloutonne et dénombrement des arêtes à l’intérieur et entre les classes."
+        Tutorial_12_Trees_Degree_Counting_Connectivity.pdf: "Lemme des poignées de main et suites de degrés, les deux équations d’un arbre (compter feuilles, sommets et arêtes), prouver qu’un graphe contient un cycle, peu ou beaucoup d’arêtes et connexité, et l’argument d’alternance contre les cycles hamiltoniens dans les graphes bipartis."
         COMP339_Lecture_Graph_Theory_Basics.pdf: "Bases de la théorie des graphes (sections 11.1 à 11.3) : graphes orientés et non orientés, pistes, chemins et cycles, connexité, sous-graphes et compléments, isomorphisme de graphes et degré d’un sommet."
         COMP339_Tutorial_7_Graph_Theory.pdf: "Lemme des poignées de main, graphes complets et réguliers, pistes eulériennes et théorème d’Euler, nombre minimal d’arêtes d’un graphe connexe, graphes bipartis et planaires (K5 et K3,3), et forcer un triangle."
         COMP339_Tutorial_8_Graph_Theory.pdf: "Formule d’Euler et bornes sur les arêtes, subdivisions et théorème de Kuratowski (graphe de Petersen), compléments, chemins et cycles hamiltoniens, arbres et sommets pendants, orientations et théorème de Rédei."
