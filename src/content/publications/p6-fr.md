@@ -14,6 +14,7 @@ lang: fr-CA
 - Revue : Computers
 - Numéro spécial : Avancées récentes en réseaux sociaux et médias sociaux
 - DOI : [https://doi.org/10.3390/computers15020083](https://doi.org/10.3390/computers15020083)
+- Code : [https://github.com/benymaxparsa/spider-community-detection](https://github.com/benymaxparsa/spider-community-detection) (archivé sur Zenodo : [10.5281/zenodo.24724732](https://doi.org/10.5281/zenodo.24724732))
 - PDF de l’article : [Voir sur ResearchGate](https://www.researchgate.net/profile/Parsa-Kamalipour/publication/400410840_Spider_Community_Detection_Seeded_Geodesic_Expansion_with_Modularity-Guided_Refinement_and_Greedy_Merge_Matching/links/698bb00312f837212a1961b3/Spider-Community-Detection-Seeded-Geodesic-Expansion-with-Modularity-Guided-Refinement-and-Greedy-Merge-Matching.pdf)
 
 ## Résumé: 
